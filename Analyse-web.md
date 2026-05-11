@@ -1,7 +1,7 @@
 # Analyse web
 
 ## Description
-Notre application servirait a la supervision de mini-jeux (suite, morse) et au contrôle du matériel connecté (Pi Pico, bread board) via une page web. 
+Notre application servira a la supervision de mini-jeux (suite, morse) et au contrôle du matériel connecté (Pi Pico, bread board) via une page web. 
 
 L'objectif est de récupérer des données venant de boutons et d'en renvoyer sur des leds.
 
