@@ -33,8 +33,7 @@ Boutons / LEDs / Pi Pico
 
 ## Choix techniques
 ### Backend :
-Nous avons choisi de développer le backend en TypeScript avec le framework [NestJS](https://nestjs.com/?utm_source=chatgpt.com)
-.
+Nous avons choisi de développer le backend en TypeScript avec le framework NestJS.
 
 Ce choix a été fait car NestJS :
 
@@ -94,7 +93,7 @@ d’afficher les scores,
 d’afficher l’état du matériel,
 d’interagir avec les LEDs et boutons.
 
-## Documentation API
+### Documentation API
 
 L’API sera documentée avec Swagger grâce au module @nestjs/swagger.
 
