@@ -33,13 +33,13 @@ Boutons / LEDs / Pi Pico
 
 ## Choix techniques
 ### Backend :
-Nous avons choisi de développer le backend en TypeScript avec le framework NestJS.
+Nous avons choisi de développer le backend en TypeScript avec le framework Express.js.
 
-Ce choix a été fait car NestJS :
+Ce choix a été fait car Express.js :
 
 * possède une architecture modulaire claire,
 * facilite la création d’API REST,
-* intègre facilement Swagger,
+* s’intègre facilement avec des bibliothèques comme JWT, Swagger via middleware.
 * simplifie l’authentification JWT,
 * est adapté aux projets modernes en TypeScript.
 
@@ -47,7 +47,7 @@ Le backend sera responsable :
 
 * de la communication avec le matériel,
 * de la gestion des scores,
-* de l’authentification,
+* de l’authentification (via middleware Express),
 * de l’envoi et réception des données temps réel.
 
 ### DB : 
@@ -91,7 +91,7 @@ Le frontend permettra :
 
 ### Documentation API
 
-L’API sera documentée avec Swagger grâce au module @nestjs/swagger.
+L’API sera documentée avec Swagger grâce au module swagger-ui-express + JSDoc / OpenAPI.
 
 Swagger permettra :
 
@@ -112,7 +112,7 @@ Le projet sera géré avec :
 * inscription
 * connexion
 * déconnexion
-* sécurisation JWT
+* sécurisation JWT (géré côté Express avec middleware)
 
 ### Gestion des scores
 * sauvegarde des scores
@@ -125,7 +125,7 @@ Le projet sera géré avec :
 * contrôle des LEDs
 
 ### Temps réel
-* affichage des données en direct
+* affichage des données en direct (via Socket.io côté Express)
 * mise à jour automatique des scores
 * synchronisation frontend/backend
 
