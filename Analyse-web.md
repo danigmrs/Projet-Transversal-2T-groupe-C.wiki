@@ -3,7 +3,7 @@
 ## Description
 Description
 
-Notre application web permettra la supervision de mini-jeux interactifs (suite logique, morse, etc.) ainsi que le contrôle du matériel connecté via une interface web moderne.
+Notre application web permettra la supervision de mini-jeux interactifs ainsi que le contrôle du matériel connecté via une interface web moderne.
 
 Le système communiquera avec du matériel électronique tel qu’un Raspberry Pi Pico connecté à une breadboard contenant des boutons et des LEDs.
 
@@ -11,7 +11,7 @@ L’objectif principal est :
 
 * de récupérer les données envoyées par les boutons,
 * de traiter ces données côté backend,
-* puis de renvoyer des informations vers les LEDs afin d’interagir avec les joueurs en temps réel.
+* de renvoyer des informations vers les LEDs afin d’interagir avec les joueurs en temps réel.
 
 L’application permettra :
 
@@ -115,12 +115,6 @@ Le projet sera géré avec :
 * connexion
 * déconnexion
 * sécurisation JWT
-
-### Mini-jeux
-* jeu de suite logique
-* jeu morse
-* système de validation des réponses
-* interaction avec LEDs et boutons
 
 ### Gestion des scores
 * sauvegarde des scores
