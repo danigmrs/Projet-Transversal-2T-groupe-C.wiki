@@ -4,6 +4,8 @@ Voici un texte que tu peux mettre dans votre wiki :
 
 ## Explication du diagramme des flux applicatifs
 
+<img width="557" height="1005" alt="diagramme des flux applicatifs" src="https://github.com/user-attachments/assets/82b7516e-a463-4944-83ed-fa9ac67aa21e" />
+
 Ce diagramme présente les échanges de données entre le Raspberry Pi Pico W, l’infrastructure serveur et l’application web dans le cadre de notre jeu de type Simon. Le système fonctionne dans deux sens : un flux aller, du Pico W vers l’application web, et un flux retour, de l’application web vers le Pico W.
 
 Dans le flux aller, le joueur interagit avec le jeu en appuyant sur l’un des quatre boutons connectés au Raspberry Pi Pico W. Chaque bouton est relié à une entrée GPIO du microcontrôleur. Le Pico W lit ces entrées, analyse l’action du joueur et publie les informations importantes via MQTT. Les données envoyées peuvent contenir le score, le niveau actuel, l’état de la partie ou encore la séquence en cours.
@@ -21,4 +23,4 @@ Dans le flux retour, l’utilisateur peut envoyer des commandes depuis l’inter
 Le Pico W est abonné à ce topic de commandes. Lorsqu’un message arrive, il l’interprète et agit en conséquence : démarrage du jeu, reset, allumage ou extinction d’une LED, ou affichage d’une nouvelle séquence lumineuse. Ce fonctionnement permet donc une communication bidirectionnelle entre l’application web et le dispositif électronique.
 
 Cette architecture a été choisie car elle est modulaire, simple à tester et adaptée à un projet IoT. Chaque composant a un rôle bien défini : les boutons et LEDs représentent l’interaction physique, le Pico W fait le lien avec le monde matériel, Mosquitto assure la communication MQTT, le backend traite les données, la base de données les conserve, et le frontend les présente à l’utilisateur.
-![alt](url)
+
