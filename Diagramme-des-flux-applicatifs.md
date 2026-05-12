@@ -1,7 +1,3 @@
-Voici un texte que tu peux mettre dans votre wiki :
-
----
-
 ## Explication du diagramme des flux applicatifs
 
 <img width="557" height="1005" alt="diagramme des flux applicatifs" src="https://github.com/user-attachments/assets/82b7516e-a463-4944-83ed-fa9ac67aa21e" />
