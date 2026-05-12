@@ -39,7 +39,7 @@ Le Raspberry Pi Pico est connecté à une breadboard contenant :
 Le Pico agit comme contrôleur principal :
 - il lit l’état des boutons,
 - il envoie les données au backend,
-- il reçoit des commandes pour allumer ou éteindre les LEDs.
+- il reçoit des commandes pour allumer ou éteindre le programme.
 
 ---
 
@@ -58,12 +58,6 @@ Lorsqu’un joueur appuie sur un bouton :
 ---
 
 ## 2. Contrôle des LEDs
-
-Le backend peut envoyer une commande au Raspberry Pi Pico afin :
-
-- d’allumer une LED,
-- d’éteindre une LED,
-- de créer des effets lumineux.
 
 Les LEDs permettent :
 - d’indiquer des événements du jeu,
@@ -99,7 +93,7 @@ Chaque LED est reliée :
 
 ### Objectif des résistances
 
-Les résistances protègent les LEDs contre une surtension.
+Protéger les LEDs d'une surtension.
 
 ---
 
