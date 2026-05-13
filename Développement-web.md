@@ -29,10 +29,110 @@ Le frontend est développé avec :
 
 ## Backend
 
-Le frontend communique avec un backend Express via des requêtes HTTP.
+# Objectifs du backend
 
-Le backend permet :
-- de gérer l’authentification,
-- de récupérer l’utilisateur connecté,
-- de sauvegarder les scores,
-- de récupérer le top 5 des meilleurs scores.
+Le backend permet de :
+
+- recevoir les données des boutons depuis le Raspberry Pi Pico,
+- traiter les actions des joueurs,
+- gérer les scores et les parties,
+- envoyer des commandes aux LEDs,
+- sécuriser les accès avec une authentification JWT,
+- communiquer avec le frontend en temps réel.
+
+---
+
+# Technologies utilisées
+
+| Technologie | Rôle |
+|---|---|
+| Express | Framework backend |
+| TypeScript | Langage principal |
+| JWT | Authentification |
+| Swagger | Documentation API |
+| Supabase (PostgreSQL) | Base de données |
+
+---
+
+# Architecture du backend
+
+Le backend est organisé de manière modulaire :
+
+## Modules principaux
+
+- **Auth Module**
+- **Users Module**
+- **Game Module**
+- **Score Module**
+- **Hardware Module**
+
+---
+
+# Description des modules
+
+## Auth Module
+
+Gère l’authentification des utilisateurs.
+
+### Fonctionnalités
+- Inscription
+- Connexion
+- Génération de token JWT
+- Protection des routes
+
+---
+
+## Users Module
+
+Gère les utilisateurs.
+
+### Fonctionnalités
+- Création d’utilisateur
+- Récupération des profils
+- Gestion des informations utilisateurs
+
+---
+
+## Game Module
+
+Gère les parties de jeu.
+
+### Fonctionnalités
+- Lancement d’une partie
+- Fin de partie
+- Gestion de l’état du jeu
+- Interaction avec les boutons
+
+---
+
+## Score Module
+
+Gère les scores des joueurs.
+
+### Fonctionnalités
+- Enregistrement des scores
+- Classement des joueurs
+- Affichage du top 5
+- Historique des parties
+
+---
+
+## Hardware Module
+
+Gère la communication avec le Raspberry Pi Pico.
+
+### Fonctionnalités
+- Réception des données des boutons
+- Envoi des commandes aux LEDs
+- Gestion des événements en temps réel
+
+---
+
+# Communication avec le Raspberry Pi Pico
+
+Le backend agit comme intermédiaire entre le matériel et le frontend.
+
+## Flux de données
+
+```txt
+Bouton pressé → Pico → Backend → Traitement → Frontend
