@@ -7,6 +7,7 @@
 - Théo Vanroy
 - Brian Marchal
 - Manon Colard
+- Da Silva Marques Lukas
 - Victor Somers
 ## règlement interne
 - Essayer d’avoir une atmosphère calme
@@ -14,7 +15,7 @@
 ## Répartition des rôles au sein du groupe
 | Signature | Nom |
 |:---|---:|
-| Administration des systèmes et Réseaux | Daniel Gokalp, Daniel Pinto Guimares Amaral, Jermie Nsenda et Pablo Paquay|
+| Administration des systèmes et Réseaux | Daniel Gokalp, Daniel Pinto Guimares Amaral, Jermie Nsenda, Da Silva Marques Lukas et Pablo Paquay|
 |Electronique|Théo Vanroy et Brian Marchal|
 |Développement informatique |Manon Colard et Victor Somers|
 
