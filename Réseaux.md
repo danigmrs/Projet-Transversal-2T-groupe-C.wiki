@@ -1,12 +1,12 @@
-# 🌐 Schéma réseau et plan d’adressage
+# Schéma réseau et plan d’adressage
 
-## 📷 Architecture réseau
+## Architecture réseau
 
 <img width="799" height="648" alt="Schéma réseau" src="https://github.com/user-attachments/assets/8ab13838-e1a5-4b14-bc02-065b6816e9a9" />
 
 ---
 
-## 📷 Plan d’adressage VLAN
+## Plan d’adressage VLAN
 <img width="727" height="181" alt="Plan d&#39;adressage" src="https://github.com/user-attachments/assets/edb4d442-f4aa-4b03-b05a-9fefa780cbb9" />
 
 ---
