@@ -7,7 +7,7 @@
 - Théo Vanroy
 - Brian Marchal
 - Manon Colard
-- Da Silva Marques Lukas
+- Lukas Da Silva Marques 
 - Victor Somers
 ## règlement interne
 - Essayer d’avoir une atmosphère calme
