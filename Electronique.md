@@ -155,13 +155,5 @@ Il est connecté :
 - à la base de données Supabase,
 - au frontend React.
 
-## Architecture globale
+## Schéma électronique
 
-```txt
-Boutons / LEDs / Raspberry Pi Pico
-                ↓
-          API Backend
-                ↓
-        Base de données
-                ↓
-        Frontend React
