@@ -111,12 +111,12 @@ Cette séparation permet d’isoler les utilisateurs invités du reste de l’in
 
 ---
 
-## VLAN 50 — DMZ
+## VLAN 1 — DMZ
 
 | Paramètre | Valeur |
 |---|---|
-| Réseau | `192.168.50.0/24` |
-| Gateway | `192.168.50.1` |
+| Réseau | `192.168.1.0/24` |
+| Gateway | `192.168.1.1` |
 
 La **DMZ (Demilitarized Zone)** héberge les services exposés vers Internet :
 
