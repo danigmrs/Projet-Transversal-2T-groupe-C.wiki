@@ -14,8 +14,7 @@
 ## Répartition des rôles au sein du groupe
 | Signature | Nom |
 |:---|---:|
-| Administration des systèmes et réseaux | Daniel Gokalp et Daniel Pinto Guimares Amaral|
-|Réseaux |Jermie Nsenda et Pablo Paquay|
+| Administration des systèmes et Réseaux | Daniel Gokalp, Daniel Pinto Guimares Amaral, Jermie Nsenda et Pablo Paquay|
 |Electronique|Théo Vanroy et Brian Marchal|
 |Développement informatique |Manon Colard et Victor Somers|
 
