@@ -29,8 +29,6 @@ Le frontend est développé avec :
 
 ## Backend
 
-# Objectifs du backend
-
 Le backend permet de :
 
 - recevoir les données des boutons depuis le Raspberry Pi Pico,
@@ -42,7 +40,7 @@ Le backend permet de :
 
 ---
 
-# Technologies utilisées
+Le backend est développé avec :
 
 | Technologie | Rôle |
 |---|---|
