@@ -50,7 +50,7 @@ Le backend permet de :
 | TypeScript | Langage principal |
 | JWT | Authentification |
 | Swagger | Documentation API |
-| Supabase (PostgreSQL) | Base de données |
+| SQL light | Base de données |
 
 ---
 
