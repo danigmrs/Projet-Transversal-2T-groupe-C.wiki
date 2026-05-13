@@ -1,6 +1,6 @@
-# 🔄 Diagramme des flux applicatifs
+# Diagramme des flux applicatifs
 
-## 📷 Schéma des flux applicatifs
+## Schéma des flux applicatifs
 
 <p align="center">
   <img width="557" height="1005" alt="diagramme des flux applicatifs" src="https://github.com/user-attachments/assets/82b7516e-a463-4944-83ed-fa9ac67aa21e" />
@@ -8,7 +8,7 @@
 
 ---
 
-# 📝 Explication du diagramme des flux applicatifs
+# Explication du diagramme des flux applicatifs
 
 Ce diagramme présente les échanges de données entre le **Raspberry Pi Pico W**, l’infrastructure serveur et l’application web dans le cadre de notre jeu de type **Simon**.
 
@@ -19,7 +19,7 @@ Le système fonctionne dans deux sens :
 
 ---
 
-# 📤 Flux aller — Pico W vers Web
+# Flux aller — Pico W vers Web
 
 Dans le flux aller, le joueur interagit avec le jeu en appuyant sur l’un des quatre boutons connectés au Raspberry Pi Pico W.
 
@@ -41,7 +41,7 @@ Les données envoyées peuvent contenir :
 
 ---
 
-# 📡 Utilisation du protocole MQTT
+# Utilisation du protocole MQTT
 
 Le choix de MQTT est particulièrement adapté car il s’agit :
 
@@ -61,7 +61,7 @@ Le broker **Mosquitto** se charge ensuite de redistribuer les messages vers les 
 
 ---
 
-# 🖥 Backend API
+# Backend API
 
 Le backend API récupère les messages provenant du broker MQTT.
 
@@ -77,7 +77,7 @@ Cette séparation permet de conserver une architecture claire et modulaire.
 
 ---
 
-# 🗄 Base de données
+# Base de données
 
 La base de données permet de conserver durablement les informations importantes du système.
 
@@ -92,7 +92,7 @@ Cela permet de suivre l’activité du jeu dans le temps.
 
 ---
 
-# 🌐 Frontend Web
+# Frontend Web
 
 Le frontend web permet d’afficher les informations du jeu à l’utilisateur.
 
@@ -109,7 +109,7 @@ Cette séparation permet d’isoler l’interface utilisateur de la logique serv
 
 ---
 
-# 📥 Flux retour — Web vers Pico W
+# Flux retour — Web vers Pico W
 
 Le système fonctionne également dans le sens inverse.
 
@@ -139,7 +139,7 @@ Lorsqu’un message MQTT est reçu, le Pico peut :
 
 ---
 
-# 🔁 Communication bidirectionnelle
+# Communication bidirectionnelle
 
 Cette architecture permet une communication bidirectionnelle complète entre :
 
@@ -155,7 +155,7 @@ Le système peut donc :
 
 ---
 
-# ✅ Justification des choix techniques
+# Justification des choix techniques
 
 Cette architecture a été choisie car elle est :
 
@@ -177,7 +177,7 @@ Chaque composant possède un rôle précis :
 
 ---
 
-# 🎯 Conclusion
+# Conclusion
 
 Cette architecture permet de séparer proprement :
 
