@@ -31,6 +31,7 @@ La signature de chaque membre.
 - Théo Vanroy
 - Brian Marchal
 - Manon Colard
+- Lukas Da Silva Marques 
 - Victor Somers
 
 
