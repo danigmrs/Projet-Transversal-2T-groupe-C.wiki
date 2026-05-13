@@ -76,7 +76,15 @@ Gère l’authentification des utilisateurs.
 - Inscription
 - Connexion
 - Génération de token JWT
+
+<img width="290" height="86" alt="image (3)" src="https://github.com/user-attachments/assets/e0d99da5-39d7-40ac-ba7f-88a2c2608729" />
+
+Les tokens sont automatiquement réinitialiser lorsqu'on se déconnecte.
+
 - Protection des routes
+- Cookies
+<img width="532" height="181" alt="image (1)" src="https://github.com/user-attachments/assets/f8339fb4-5969-43c1-b90e-11d32d1d4a4c" />
+
 
 ---
 
@@ -124,6 +132,16 @@ Gère la communication avec le Raspberry Pi Pico.
 - Envoi des commandes aux LEDs
 - Gestion des événements en temps réel
 
+## Coverage test
+
+<img width="574" height="443" alt="image (2)" src="https://github.com/user-attachments/assets/c795589e-ce8b-4631-af03-3de09db6727c" />
+
+---
+
+## Tests
+
+<img width="213" height="188" alt="image (5)" src="https://github.com/user-attachments/assets/36425b87-0c3a-4d92-b4a8-26db8abec098" />
+
 ---
 
 # Communication avec le Raspberry Pi Pico
@@ -134,3 +152,6 @@ Le backend agit comme intermédiaire entre le matériel et le frontend.
 
 ```txt
 Bouton pressé → Pico → Backend → Traitement → Frontend
+
+
+
