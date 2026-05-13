@@ -7,7 +7,7 @@
 ---
 
 ## Plan d’adressage VLAN
-<img width="728" height="174" alt="Nouvelle version vlan 1" src="https://github.com/user-attachments/assets/fca3c82c-6464-4cb7-8153-e36360e759ac" />
+<img width="727" height="150" alt="VLAN 1 propre" src="https://github.com/user-attachments/assets/2038870f-a355-4308-a4cb-a6381348f504" />
 
 ---
 
