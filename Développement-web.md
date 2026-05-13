@@ -11,7 +11,7 @@ L’objectif est de permettre au joueur de :
 - voir son score en temps réel,
 - sauvegarder son score,
 - consulter le classement des meilleurs joueurs,
-- communiquer avec le Raspberry Pi Pico via USB.
+- communiquer avec le Raspberry Pi Pico via un broker MQTT.
 
 ---
 
