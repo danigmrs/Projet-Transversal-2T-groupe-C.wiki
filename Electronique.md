@@ -157,15 +157,15 @@ Il est connecté :
 
 ## Schéma électronique
 
-# Schéma électronique
-
 ## Montage électronique du jeu Simon
 
-<img width="674" height="409" alt="Schéma électronique" src="https://github.com/user-attachments/assets/6d40806a-d60d-4d5c-9a26-bd451355ad5c" />
+<p align="center">
+  <img width="674" height="409" alt="Schéma électronique" src="https://github.com/user-attachments/assets/6d40806a-d60d-4d5c-9a26-bd451355ad5c" />
+</p>
 
 ---
 
-# Explication du schéma électronique
+## Explication du schéma électronique
 
 Ce schéma électronique représente le montage matériel utilisé pour notre jeu de type **Simon** basé sur un **Raspberry Pi Pico W**.
 
@@ -179,7 +179,7 @@ Le système est composé :
 
 ---
 
-# Raspberry Pi Pico W
+## Raspberry Pi Pico W
 
 Le Raspberry Pi Pico W constitue l’élément central du montage.
 
@@ -194,7 +194,7 @@ Le Pico W est connecté à l’infrastructure IoT grâce à son module WiFi int�
 
 ---
 
-# Boutons poussoirs
+## Boutons poussoirs
 
 Les quatre boutons poussoirs sont connectés aux entrées GPIO du Pico W.
 
@@ -210,7 +210,7 @@ Les boutons sont utilisés comme **entrées numériques**.
 
 ---
 
-# LEDs
+## LEDs
 
 Les quatre LEDs représentent les sorties lumineuses du système.
 
@@ -224,7 +224,7 @@ Le Raspberry Pi Pico W active ou désactive les LEDs afin :
 
 ---
 
-# Résistances de protection
+## Résistances de protection
 
 Chaque LED est reliée à une résistance de limitation de courant.
 
@@ -238,7 +238,7 @@ Sans ces résistances, les LEDs ou le microcontrôleur pourraient être endommag
 
 ---
 
-# Breadboard et prototypage
+## Breadboard et prototypage
 
 Le montage est réalisé sur une breadboard afin de faciliter :
 
@@ -251,7 +251,7 @@ Cette solution est particulièrement adaptée au développement d’un prototype
 
 ---
 
-# Communication IoT
+## Communication IoT
 
 Le Raspberry Pi Pico W communique avec l’infrastructure réseau via WiFi.
 
@@ -266,7 +266,7 @@ Cette architecture permet une communication temps réel entre la partie matérie
 
 ---
 
-# Choix du Raspberry Pi Pico W
+## Choix du Raspberry Pi Pico W
 
 Le choix du Raspberry Pi Pico W est particulièrement adapté à ce projet grâce à plusieurs avantages :
 
@@ -279,7 +279,7 @@ Le choix du Raspberry Pi Pico W est particulièrement adapté à ce projet grâc
 
 ---
 
-# Fonctionnement global du système
+## Fonctionnement global du système
 
 Ce schéma permet au système de gérer l’intégralité des interactions physiques du jeu :
 
@@ -291,6 +291,6 @@ Ce schéma permet au système de gérer l’intégralité des interactions physi
 
 ---
 
-# Conclusion
+## Conclusion
 
 L’ensemble constitue l’interface matérielle principale de notre projet IoT Simon et permet d’assurer l’interaction entre le joueur, le Raspberry Pi Pico W et l’infrastructure réseau.
