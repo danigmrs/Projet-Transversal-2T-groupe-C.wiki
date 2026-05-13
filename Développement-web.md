@@ -119,6 +119,9 @@ Gère les scores des joueurs.
 - Enregistrement des scores
 - Classement des joueurs
 - Affichage du top 5
+
+<img width="244" height="178" alt="image (6)" src="https://github.com/user-attachments/assets/14046a23-7d71-4203-b4e6-268337ae1bf4" />
+
 - Historique des parties
 
 ---
