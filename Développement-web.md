@@ -25,7 +25,7 @@ Le frontend est développé avec :
 | TypeScript | Typage du code pour éviter certaines erreurs |
 | Vite | Lancement rapide du projet frontend |
 | CSS | Mise en forme du jeu |
-| Web Serial API | Communication USB avec le Raspberry Pi Pico |
+| Web Serial API | Communication via MQTT avec le Raspberry Pi Pico |
 
 ## Backend
 
@@ -46,7 +46,7 @@ Le backend est développé avec :
 |---|---|
 | Express | Framework backend |
 | TypeScript | Langage principal |
-| JWT | Authentification |
+| JSON Web Token dans un cookie HttpOnly | Authentification |
 | Swagger | Documentation API |
 | SQL light | Base de données |
 
